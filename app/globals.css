@@ -224,23 +224,27 @@ body{font-size:var(--type-body);line-height:1.6;text-rendering:optimizeLegibilit
 .printing-machine-image{height:clamp(250px,44vw,560px);position:relative;overflow:hidden;background:#e5e0d8}
 .printing-machine-image img{object-fit:cover}
 .polo-collection .jacket-collection-head h2{font-size:clamp(34px,4.2vw,54px)}
-.our-video{background:#f4f3ef;padding:58px 0 66px}
-.our-video-head{margin-bottom:24px}
-.our-video-head .eyebrow{color:#e65332}
-.our-video-head h2{font:700 clamp(38px,5vw,62px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:10px 0 0;color:#172c33}
-.our-video-head h2 i{font:italic 500 1em 'Playfair Display',serif;color:#e65332;letter-spacing:-.04em}
-.our-video-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.our-video{background:#f3eadc;padding:58px 0 66px}
+.our-video-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}
+.our-video-head .eyebrow{color:#c79d22}
+.our-video-head h2{font:500 clamp(40px,6vw,78px)/1.02 'Playfair Display',serif;letter-spacing:-.045em;margin:18px 0 10px;color:#282522}
+.our-video-head h2 i{font-style:italic;color:#5b1928}
+.our-video-head p{font-size:14px;color:#81786e;margin:0}
+.our-video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .our-video-card{min-width:0}
-.our-video-card video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#172c33}
-.our-video-upload{display:inline-flex;position:relative;align-items:center;justify-content:center;margin-top:9px;padding:8px 10px;background:#e65332;color:#fff;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.our-video-card video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#172c33}
+.our-video-upload{display:inline-flex;position:relative;align-items:center;justify-content:center;padding:14px 18px;background:#e65332;color:#fff;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
 .our-video-upload input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0,0,0,0)}
 .our-video-upload:focus-within{outline:2px solid #172c33;outline-offset:3px}
-.our-video-card>span{display:block;margin-top:9px;color:#687274;font-size:8px;font-weight:700;letter-spacing:.11em}
+.our-video-empty{min-height:260px;border-top:1px dashed #d5c5ad;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px}
+.our-video-empty>span{width:72px;height:72px;border:1px solid #dfd0bd;border-radius:50%;display:grid;place-items:center;color:#5b1928}
+.our-video-empty h3{font:500 clamp(24px,3vw,36px)/1.2 'Playfair Display',serif;color:#282522;margin:24px 0 8px}
+.our-video-empty p{font-size:13px;color:#897f73;margin:0}
 @media(max-width:700px){.jacket-collection{padding:44px 0 48px}.jacket-collection-head{display:block;margin-bottom:18px}.jacket-collection-head h2{font-size:clamp(38px,9vw,52px)}.jacket-collection-note{margin-top:10px;font-size:7px}.jacket-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.jacket-collection-card>div{height:clamp(105px,30vw,190px)}.jacket-collection-card>div>span{left:5px;top:5px;padding:5px;font-size:6px}.jacket-collection-card h3{font-size:10px;line-height:1.25;margin-top:7px}}
 @media(max-width:700px){.tshirt-collection .jacket-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.tshirt-collection .jacket-collection-card>div{height:clamp(105px,30vw,190px)}.tshirt-collection .jacket-collection-card h3{font-size:10px}}
 @media(max-width:700px){.polo-collection .jacket-collection-head h2{font-size:clamp(32px,7vw,42px)}}
 @media(max-width:700px){.printing-machine-section{padding:44px 0 50px}.printing-machine-image{height:clamp(220px,65vw,360px)}}
-@media(max-width:700px){.our-video{padding:44px 0 50px}.our-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.our-video-card video{aspect-ratio:4/3}}
+@media(max-width:700px){.our-video{padding:44px 0 50px}.our-video-head{display:block;margin-bottom:23px}.our-video-head h2{font-size:clamp(40px,10vw,58px)}.our-video-head p{font-size:12px;line-height:1.6}.our-video-head .our-video-upload{margin-top:20px}.our-video-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:9px}.our-video-card video{aspect-ratio:4/3}.our-video-empty{min-height:240px}.our-video-empty h3{font-size:25px}.our-video-empty p{font-size:11px;line-height:1.5}}
 .category-image-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .category-image-card{margin:0}
 .category-image-card>div{height:clamp(300px,36vw,480px);position:relative;overflow:hidden;background:#ded8cf}
