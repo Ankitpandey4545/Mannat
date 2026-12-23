@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import {Menu,X,ArrowUpRight,Phone,MapPin} from 'lucide-react';
 
-const links=[['Polo & T-shirts','/polo-tshirts'],['Hoodies & uniforms','/hoodies-uniforms'],['About','/about'],['Contact','/contact']];
+const links=[['About','/about'],['Contact','/contact']];
 const whatsappUrl='https://wa.me/919718075073?text='+encodeURIComponent('नमस्ते MANNATTEES, मुझे bulk clothing order के बारे में बात करनी है। कृपया आगे की जानकारी साझा करें। / Hello MANNATTEES, I’d like to discuss a bulk clothing order. Please share the next steps.');
 
 export default function Navbar(){

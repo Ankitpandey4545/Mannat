@@ -198,6 +198,49 @@ body{font-size:var(--type-body);line-height:1.6;text-rendering:optimizeLegibilit
 @media(max-width:700px){.hero-next{top:auto;bottom:20px;right:20px;transform:none;width:46px;height:46px}.hero-next:hover{transform:scale(1.05)}}
 
 .category-image-section{background:#f5f2eb}
+.jacket-collection{background:#f4f3ef;padding:54px 0 60px}
+.jacket-collection-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}
+.jacket-collection-head .eyebrow{color:#e65332}
+.jacket-collection-head h2{font:700 clamp(38px,5vw,62px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:10px 0 0;color:#172c33}
+.jacket-collection-head h2 i{font:italic 500 1em 'Playfair Display',serif;color:#e65332;letter-spacing:-.04em}
+.jacket-collection-note{display:flex;align-items:center;gap:8px;margin-bottom:7px;color:#687274;font-size:8px;font-weight:700;letter-spacing:.12em}
+.jacket-collection-note svg{color:#e65332}
+.jacket-collection-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.jacket-collection-card{margin:0;min-width:0}
+.jacket-collection-card>div{height:clamp(220px,27vw,340px);position:relative;overflow:hidden;background:#e5e0d8}
+.jacket-collection-card img{object-fit:cover;transition:transform .6s ease}
+.jacket-collection-card:hover img{transform:scale(1.025)}
+.jacket-collection-card>div>span{position:absolute;left:14px;top:14px;z-index:1;padding:9px 11px;background:rgba(255,255,255,.9);color:#172c33;font-size:8px;font-weight:700;letter-spacing:.12em}
+.jacket-collection-card h3{font:600 18px Manrope,sans-serif;margin:13px 0 0;color:#172c33}
+.tshirt-collection{background:#fff}
+.tshirt-collection .jacket-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hoodies-collection{background:#f4f3ef}
+.other-products{background:#fff}
+.printing-machine-section{background:#f4f3ef;padding:58px 0 68px}
+.printing-machine-heading{margin-bottom:24px}
+.printing-machine-heading .eyebrow{color:#e65332}
+.printing-machine-heading h2{font:700 clamp(38px,5vw,62px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:10px 0 0;color:#172c33}
+.printing-machine-heading h2 i{font:italic 500 1em 'Playfair Display',serif;color:#e65332;letter-spacing:-.04em}
+.printing-machine-image{height:clamp(250px,44vw,560px);position:relative;overflow:hidden;background:#e5e0d8}
+.printing-machine-image img{object-fit:cover}
+.polo-collection .jacket-collection-head h2{font-size:clamp(34px,4.2vw,54px)}
+.our-video{background:#f4f3ef;padding:58px 0 66px}
+.our-video-head{margin-bottom:24px}
+.our-video-head .eyebrow{color:#e65332}
+.our-video-head h2{font:700 clamp(38px,5vw,62px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:10px 0 0;color:#172c33}
+.our-video-head h2 i{font:italic 500 1em 'Playfair Display',serif;color:#e65332;letter-spacing:-.04em}
+.our-video-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.our-video-card{min-width:0}
+.our-video-card video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#172c33}
+.our-video-upload{display:inline-flex;position:relative;align-items:center;justify-content:center;margin-top:9px;padding:8px 10px;background:#e65332;color:#fff;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.our-video-upload input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0,0,0,0)}
+.our-video-upload:focus-within{outline:2px solid #172c33;outline-offset:3px}
+.our-video-card>span{display:block;margin-top:9px;color:#687274;font-size:8px;font-weight:700;letter-spacing:.11em}
+@media(max-width:700px){.jacket-collection{padding:44px 0 48px}.jacket-collection-head{display:block;margin-bottom:18px}.jacket-collection-head h2{font-size:clamp(38px,9vw,52px)}.jacket-collection-note{margin-top:10px;font-size:7px}.jacket-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.jacket-collection-card>div{height:clamp(105px,30vw,190px)}.jacket-collection-card>div>span{left:5px;top:5px;padding:5px;font-size:6px}.jacket-collection-card h3{font-size:10px;line-height:1.25;margin-top:7px}}
+@media(max-width:700px){.tshirt-collection .jacket-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.tshirt-collection .jacket-collection-card>div{height:clamp(105px,30vw,190px)}.tshirt-collection .jacket-collection-card h3{font-size:10px}}
+@media(max-width:700px){.polo-collection .jacket-collection-head h2{font-size:clamp(32px,7vw,42px)}}
+@media(max-width:700px){.printing-machine-section{padding:44px 0 50px}.printing-machine-image{height:clamp(220px,65vw,360px)}}
+@media(max-width:700px){.our-video{padding:44px 0 50px}.our-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.our-video-card video{aspect-ratio:4/3}}
 .category-image-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .category-image-card{margin:0}
 .category-image-card>div{height:clamp(300px,36vw,480px);position:relative;overflow:hidden;background:#ded8cf}
