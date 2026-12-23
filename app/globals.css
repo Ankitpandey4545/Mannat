@@ -233,6 +233,11 @@ body{font-size:var(--type-body);line-height:1.6;text-rendering:optimizeLegibilit
 .our-video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .our-video-card{min-width:0}
 .our-video-card video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#172c33}
+.our-video-card{position:relative}
+.our-video-remove{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;display:grid;place-items:center;background:rgba(21,43,53,.85);color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+.our-video-remove:hover{background:#e65332;transform:scale(1.06)}
+.our-video-remove:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.our-video-status{margin:-12px 0 18px;color:#5b1928;font-size:12px}
 .our-video-upload{display:inline-flex;position:relative;align-items:center;justify-content:center;padding:14px 18px;background:#e65332;color:#fff;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
 .our-video-upload input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0,0,0,0)}
 .our-video-upload:focus-within{outline:2px solid #172c33;outline-offset:3px}
