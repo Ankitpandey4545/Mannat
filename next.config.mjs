@@ -1,1 +1,1 @@
-const nextConfig={turbopack:{root:process.env.HOME || process.cwd()},images:{remotePatterns:[{protocol:'https',hostname:'images.unsplash.com'}]}};export default nextConfig;
+const nextConfig={turbopack:{root:process.env.HOME || process.cwd()},images:{remotePatterns:[{protocol:'https',hostname:'images.unsplash.com'},{protocol:'https',hostname:'plus.unsplash.com'},{protocol:'https',hostname:'m.media-amazon.com'}]}};export default nextConfig;
